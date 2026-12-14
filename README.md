@@ -1,5 +1,8 @@
 # Screech
 
+<img width="2961" height="1677" alt="IMG_7253" src="https://github.com/user-attachments/assets/0c4e615f-8756-420e-bc31-5e400a6df956" />
+
+
 Screech is a small four-legged walking robot with an animated OLED face, controlled from a phone over WiFi. It is an adaptation of the the open-source [Sesame Robot Project](https://github.com/dorianborian/sesame-robot) by Dorian Todd, with my own firmware and hardware changes, my own face artwork, my own web controller styling, and a body I designed and made by hand.
 
 The body is hand-made: I used some of the Sesame STL shapes as reference and built my own parts out of paper, reinforced with wooden dowels and glue. The electronics are based on the hand-wired LOLIN S2 Mini.
